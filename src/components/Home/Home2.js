@@ -12,25 +12,19 @@ function Home2() {
         <Row>
           <Col md={8} className="home-about-description">
             <h1 style={{ fontSize: "2.6em", fontWeight: "bold" }}>
-              Hi there! I'm <span className="purple">Senthalan Vyravanathan</span>
+              Hi there! I'm <span className="purple">Senthalan Vyravanathan</span> <span style={{ fontSize: "0.6em", color: "#a588c0" }}>(Senth Vyra)</span>
             </h1>
             <p className="home-about-body">
-              I’m a passionate and driven software engineer, always excited to create innovative solutions and tackle challenges that make a positive impact in the tech industry. 🚀
+              I'm an <b className="purple">entrepreneur, software engineer and technology leader</b> passionate about building meaningful digital products and creating opportunities beyond geographical boundaries. 🚀
               <br />
               <br />
-              With a B.Sc. in Information Technology from <b className="purple">SLIIT</b>, I have expertise in <b className="purple">Java, React, MERN</b>, and Agile methodologies. My journey has led me through exciting projects in:
-              <i>
-                <b className="purple"> Web Development, Mobile Apps, Security Analysis</b>
-              </i>
+              I am the <b className="purple">Chief Executive Officer of HABB Global</b>, a cloud-based technology company building business solutions for Sri Lanka and international markets. I also co-build <b className="purple">24hours.lk</b> and host <b className="purple">7RAA Studio</b>.
               <br />
               <br />
-              I am also deeply fascinated by <b className="purple">Blockchain</b> technology and enjoy building products with <b className="purple">Node.js</b> and frameworks like <b className="purple">React.js, Next.js</b>. 
+              I studied Information Technology at <b className="purple">SLIIT</b> and began my career at EWIS Career Training and Bohar Solutions, working on <b className="purple">React, MERN and Laravel</b>. My journey started in 2020 as a YouTube creator, and grew into software engineering, marketing and company leadership.
               <br />
               <br />
-              Beyond coding, I am a content creator and a YouTube partner with 12K subscribers. I actively engage with a vibrant online community of <b className="purple">100K+ followers</b> on social platforms.
-              <br />
-              <br />
-              I believe in the power of collaboration and open-minded perspectives. Let's connect and work together on meaningful projects that drive innovation and make a difference! 💡
+              <i><b className="purple">Build meaningful things. Empower people. Create opportunities without boundaries.</b></i> 💡
             </p>
           </Col>
           <Col md={4} className="myAvtar">

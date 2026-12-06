@@ -7,10 +7,10 @@ function Type() {
       options={{
         strings: [
           "Founder & CEO of HABB Global",
-          "Software Developer",
-          "Freelancer",
-          "MERN Stack Developer",
-          "Open Source Contributor",
+          "Entrepreneur",
+          "Software Engineer",
+          "Technology Leader",
+          "Innovator",
         ],
         autoStart: true,
         loop: true,

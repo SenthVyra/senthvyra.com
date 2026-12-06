@@ -13,7 +13,7 @@ function Blog() {
           My Recent <strong className="purple">Blogs</strong>
         </h1>
         <p style={{ color: "white" }}>
-          Field notes on building HABB, in my own words.
+          Field notes on building HABB, in my own words. Also on my Senth Vyra LinkedIn newsletter, read by 3,700+ subscribers.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
           {blogPosts.map((post) => (

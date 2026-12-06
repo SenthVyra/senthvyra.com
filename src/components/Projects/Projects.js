@@ -10,6 +10,7 @@ import foodStock from "../../Assets/Projects/food-stock.jpg";
 import recycleApp from "../../Assets/Projects/recycle-app.jpg";
 import ecommerce from "../../Assets/Projects/ecommerce.jpg";
 import tamilNLP from "../../Assets/Projects/tamilNLP.jpg";
+import habbLogo from "../../Assets/logo.png";
 
 function Projects() {
   return (
@@ -20,7 +21,7 @@ function Projects() {
           My Recent <strong className="purple">Projects </strong>
         </h1>
         <p style={{ color: "white" }}>
-          Here are a few projects I've worked on recently.
+          Products and platforms I have built and co-built, from HABB Global to research work.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
           
@@ -93,6 +94,53 @@ function Projects() {
               description="An advanced e-commerce platform built using Laravel 11 and Livewire 3 for seamless online shopping experiences."
               ghLink="https://github.com/SenthVyra/Ecommerce-App"
               demoLink=""
+            />
+          </Col>
+          {/* HABB Cloud Ecosystem */}
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={habbLogo}
+              isBlog={false}
+              title="HABB Cloud Ecosystem"
+              description="A cloud-based product family from HABB Global: HABB One (ERP), HABB Gate (smart access control), HABB Stay (hotel management), HABB AI, HABB Digi, HABB Flow, HABB Connect and HABB POS. One engineering team, multiple solutions."
+              ghLink=""
+              demoLink="https://habbglobal.com"
+            />
+          </Col>
+
+          {/* 24hours.lk */}
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={habbLogo}
+              isBlog={false}
+              title="24hours.lk"
+              description="A unified digital services and booking platform for Sri Lanka, connecting people with travel, food, healthcare, retail and other essential services. Co-built as a co-founder."
+              ghLink=""
+              demoLink="https://24hours.lk"
+            />
+          </Col>
+
+          {/* U-Learn */}
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={habbLogo}
+              isBlog={false}
+              title="U-Learn – AI Learning App"
+              description="An AI-powered personalised learning web application built by HABB EdGrow, which I led as development lead."
+              ghLink=""
+              demoLink=""
+            />
+          </Col>
+
+          {/* Vavuniya Fashion Academy */}
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={habbLogo}
+              isBlog={false}
+              title="Vavuniya Fashion Academy Website"
+              description="The academy's official website, developed by HABB EdGrow, supporting the academy's work training women in fashion and entrepreneurship."
+              ghLink=""
+              demoLink="https://vavuniyafa.com"
             />
           </Col>
         </Row>

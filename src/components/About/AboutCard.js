@@ -8,37 +8,28 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi Everyone, I am <span className="purple">Senthalan Vyravanathan </span> 
-            from <span className="purple">Sri Lanka.</span>
+            Hi Everyone, I am <span className="purple">Senthalan Vyravanathan</span>, widely known as <span className="purple">Senth Vyra</span>, from <span className="purple">Sri Lanka.</span>
             <br />
-            I am a passionate <b className="purple">Software Engineer</b> with a strong background in 
-            <b className="purple"> Full-Stack Development, Cloud & DevOps, and AI-driven solutions.</b>
-            <br />
-            I hold a <b className="purple">B.Sc. in Information Technology</b> from SLIIT and have gained experience in 
-            developing web and mobile applications, cybersecurity, and system analysis.
+            I am an <b className="purple">entrepreneur, software engineer and technology leader</b>. My journey started in 2020 as a YouTube content creator and grew into software engineering, marketing and entrepreneurship.
             <br />
             <br />
-            I am also the <b className="purple">Founder & CEO of HABB Global</b>, a technology startup focused on delivering
-            innovative solutions in AI, cloud computing, and custom software development.
-            <br />
-            Apart from coding, I am a <b className="purple">YouTube Partner</b> with 12K+ subscribers, 
-            engaging in tech discussions and digital content creation.
+            I am the <b className="purple">Chief Executive Officer of HABB Global</b>, a company I co-founded in February 2025 with three friends from SLIIT. I believe technology should not simply make businesses faster; it should create opportunities, empower people and strengthen communities.
           </p>
           
           <ul>
             <li className="about-activity">
-              <ImPointRight /> Leading & Scaling Startups
+              <ImPointRight /> Leading & Scaling HABB Global
             </li>
             <li className="about-activity">
-              <ImPointRight /> Exploring AI & Cloud Technologies
+              <ImPointRight /> Building Cloud & AI Products
             </li>
             <li className="about-activity">
-              <ImPointRight /> Creating Digital Content
+              <ImPointRight /> Empowering Northern Sri Lanka
             </li>
           </ul>
 
           <p style={{ color: "rgb(155 126 172)" }}>
-            "Build, innovate, and inspire – because technology can change the world!"{" "}
+            "Think beyond boundaries. Build beyond borders. Create impact that lasts."{" "}
           </p>
           <footer className="blockquote-footer">Senthalan Vyravanathan</footer>
         </blockquote>
