@@ -65,7 +65,7 @@ function NavBar() {
                 target="_blank"
                 rel="noreferrer"
               >
-                <ImBlog /> Intro
+                <ImBlog /> Technical CV
               </Nav.Link>
             </Nav.Item>
             <Nav.Item>
