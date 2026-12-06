@@ -1,5 +1,6 @@
 import React from "react";
-import { Card, Col, Container, Row } from "react-bootstrap";
+import { Button, Card, Col, Container, Row } from "react-bootstrap";
+import { Link } from "react-router-dom";
 
 const experience = [
   {
@@ -149,6 +150,9 @@ function Background() {
       <h1 className="project-heading" style={{ textAlign: "center" }}>
         Work <strong className="purple">Background</strong>
       </h1>
+      <div style={{ textAlign: "center", marginBottom: "24px" }}>
+        <Button as={Link} to="/story" variant="primary">Read My Story</Button>
+      </div>
       <Row>
         <Col md={7}>
           <Card className="quote-card-view">

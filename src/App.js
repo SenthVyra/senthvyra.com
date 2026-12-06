@@ -8,6 +8,7 @@ import Blog from "./components/Blog/Blog";
 import BlogPost from "./components/Blog/BlogPost";
 import Footer from "./components/Footer";
 import Resume from "./components/Resume/ResumeNew";
+import Story from "./components/Story/Story";
 import {
   BrowserRouter as Router,
   Route,
@@ -61,6 +62,7 @@ function App() {
           <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/about" element={<About />} />
           <Route path="/resume" element={<Resume />} />
+          <Route path="/story" element={<Story />} />
           <Route path="*" element={<Navigate to="/" />} />
         </Routes>
         <Footer />
