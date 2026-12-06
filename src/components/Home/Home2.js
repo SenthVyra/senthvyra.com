@@ -1,6 +1,7 @@
 import React from "react";
 import { Button, Col, Container, Row } from "react-bootstrap";
-import { AiFillInstagram, AiFillYoutube, AiOutlineFacebook, AiOutlineGoogle } from "react-icons/ai";
+import { AiFillInstagram, AiFillYoutube, AiOutlineFacebook, AiOutlineGoogle, AiOutlineMail } from "react-icons/ai";
+import { CgWebsite } from "react-icons/cg";
 import { FaLinkedinIn } from "react-icons/fa";
 import Tilt from "react-parallax-tilt";
 import myImg from "../../Assets/avatar.jpg";
@@ -83,7 +84,7 @@ function Home2() {
               </li>
               <li className="social-icons">
                 <a
-                  href="https://www.youtube.com/Senth"
+                  href="https://www.youtube.com/senth"
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour home-social-icons"
@@ -99,6 +100,24 @@ function Home2() {
                   className="icon-colour home-social-icons"
                 >
                   <AiOutlineGoogle />
+                </a>
+              </li>
+              <li className="social-icons">
+                <a
+                  href="mailto:senth@habbglobal.com"
+                  className="icon-colour home-social-icons"
+                >
+                  <AiOutlineMail />
+                </a>
+              </li>
+              <li className="social-icons">
+                <a
+                  href="https://habbglobal.com"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="icon-colour home-social-icons"
+                >
+                  <CgWebsite />
                 </a>
               </li>
             </ul>

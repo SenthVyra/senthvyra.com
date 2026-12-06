@@ -6,8 +6,10 @@ import {
   AiFillYoutube,
   AiOutlineFacebook,
   AiOutlineGoogle,
+  AiOutlineMail,
   AiOutlineTwitter,
 } from "react-icons/ai";
+import { CgWebsite } from "react-icons/cg";
 import { FaLinkedinIn } from "react-icons/fa";
 
 function Footer() {
@@ -66,7 +68,7 @@ function Footer() {
             </li>
             <li className="social-icons">
               <a
-                href="https://www.youtube.com/Senth"
+                href="https://www.youtube.com/senth"
                 style={{ color: "white" }}
                 target="_blank" 
                 rel="noopener noreferrer"
@@ -92,6 +94,16 @@ function Footer() {
                 rel="noopener noreferrer"
               >
                 <AiOutlineTwitter />
+              </a>
+            </li>
+            <li className="social-icons">
+              <a href="mailto:senth@habbglobal.com" style={{ color: "white" }}>
+                <AiOutlineMail />
+              </a>
+            </li>
+            <li className="social-icons">
+              <a href="https://habbglobal.com" style={{ color: "white" }} target="_blank" rel="noopener noreferrer">
+                <CgWebsite />
               </a>
             </li>
           </ul>
